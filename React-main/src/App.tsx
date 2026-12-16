@@ -1,0 +1,16 @@
+import "tailwindcss"; // Tailwind CSS를 불러와서 스타일 사용
+import NavItem from "./components/NavItem";
+
+// App 컴포넌트를 정의
+function App() {
+  return (
+    // main 영역에 전체 콘텐츠 배치 및 안쪽 여백 8 적용
+    <main className="p-8">
+      {/* 제목: 글자 크기 3x1, 굵게, 파란색 적용 */}
+      <h1 className="text-headline-md text-primary">대한민국 구석구석 클론</h1>
+      <NavItem label="테마/>
+    </main>
+  );
+}
+
+export default App;
