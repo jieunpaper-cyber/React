@@ -1,4 +1,5 @@
 import "tailwindcss"; // Tailwind CSS를 불러와서 스타일 사용
+import NavItem from "./components/NavItem";
 
 // App 컴포넌트를 정의
 function App() {
@@ -7,10 +8,7 @@ function App() {
     <main className="p-8">
       {/* 제목: 글자 크기 3x1, 굵게, 파란색 적용 */}
       <h1 className="text-headline-md text-primary">대한민국 구석구석 클론</h1>
-      {/* 설명 문구: 위쪽 여백 2, 회색 글자 적용 */}
-      <p className="mt-2 text-body-sm text-on-surface-muted">
-        디자인 토큰을 @theme
-      </p>
+      <NavItem />
     </main>
   );
 }
