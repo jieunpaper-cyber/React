@@ -1,7 +1,6 @@
-/* Tailwind 연결, 이 한 줄이 Tailwind의 기본 초기화, 모든 유틸리티 클래스 불러옴 */
 @import "tailwindcss";
 
-/* 디자인 토큰 (7장 2절) — 여기 적은 이름으로 Tailwind 클래스가 생겨요 */
+/* 디자인 토큰 — 여기 적은 이름으로 Tailwind 클래스가 생겨요 */
 @theme {
   /* 색 — text-이름(글자색) · bg-이름(바탕색) · border-이름(테두리색) */
   --color-primary: #236cf6; /* 검색 버튼 · 하위 메뉴 제목 · AI 요약 강조 */
