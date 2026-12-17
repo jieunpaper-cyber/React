@@ -4,21 +4,25 @@ import LanguageSelect from "./LanguageSelect";
 
 function Header() {
   return (
-    <header>
-      <div>
+    <header
+      className="
+    fixed inset-x-0 top-0 z-110 h-header bg-neutral shadow-[1px_1px_6px_rgb(26_26_26/12%)]"
+    >
+      <div className="mx-auto flex h-full max-w-content items-center justify-between">
         {/* 로고 */}
         <h1>
-          <a href="/">
+          <a href="/" className="flex items-center justify-center w-52.5">
             <img
-              src="/public/assets/images/logo_big.png"
+              src="/assets/images/logo_big.png"
               alt="대한민국 구석구석"
+              className="shrink-0 w-full"
             />
           </a>
         </h1>
 
         {/* 메뉴: NavItem 5개 */}
-        <nav>
-          <ul>
+        <nav className="h-full">
+          <ul className="h-full flex gap-8">
             <NavItem kind="menu" label="여행" />
             <NavItem kind="menu-ai" label="추천" />
             <NavItem kind="link" label="테마" />
@@ -28,7 +32,21 @@ function Header() {
         </nav>
 
         {/* 오른쪽 유틸 기능 모음 */}
-        <div>
+        <div className="flex h-9.5 items-center gap-3">
+          {/* 검색 버튼 */}
+          <button
+            type="button"
+            aria-label="검색 버튼"
+            className="
+      flex items-center justify-center rounded-full bg-primary cursor-pointer size-9"
+          >
+            <img
+              src="/public/assets/icons/guide_search24.svg"
+              alt="검색 버튼 아이콘"
+              className="size-4.5 brightness-0 invert"
+            />
+          </button>
+
           <IconButton
             kind="link"
             label="이용 가이드"

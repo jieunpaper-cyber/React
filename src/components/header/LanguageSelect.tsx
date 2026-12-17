@@ -3,11 +3,12 @@ function LanguageSelect() {
     <button
       type="button"
       aria-expanded="false"
-      className="flex h-full cursor-pointer items-center"
+      className="
+    flex h-full cursor-pointer items-center"
     >
       <span
         className="
-        flex size-9.5 items-center justify-center"
+      flex size-9.5 items-center justify-center"
       >
         <img
           src="/assets/icons/lanquage20.svg"
@@ -17,7 +18,7 @@ function LanguageSelect() {
       </span>
       <span
         className="
-        mr-1 text-[15px] leading-[1.4] tracking-[-0.01em]"
+      mr-1 text-[15px] leading-[1.4] tracking-[-0.01em]"
       >
         한국어
       </span>
