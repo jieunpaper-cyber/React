@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 export type FooterQuickLinkProps = {
   kind: "link" | "toggle";
   label: string;
@@ -35,6 +36,10 @@ function FooterQuickLink({ kind, label }: FooterQuickLinkProps) {
       )}
     </li>
   );
+=======
+function FooterQuickLink() {
+  return null;
+>>>>>>> 43b1759641ba72fff8e86afc5492b443d571ebe2
 }
 
 export default FooterQuickLink;

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 export type FooterLogoLinkProps = {
   image: string;
   alt: string;
@@ -11,6 +12,10 @@ function FooterLogoLink({ image, alt }: FooterLogoLinkProps) {
       </a>
     </li>
   );
+=======
+function FooterLogoLink() {
+  return null;
+>>>>>>> 43b1759641ba72fff8e86afc5492b443d571ebe2
 }
 
 export default FooterLogoLink;

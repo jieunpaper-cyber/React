@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 export type SnsLinkProps = {
   name: string;
   icon: string;
@@ -17,6 +18,10 @@ function SnsLink({ name, icon }: SnsLinkProps) {
       </a>
     </li>
   );
+=======
+function SnsLink() {
+  return null;
+>>>>>>> 43b1759641ba72fff8e86afc5492b443d571ebe2
 }
 
 export default SnsLink;

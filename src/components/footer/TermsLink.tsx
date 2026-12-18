@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 export type TermsLinkProps = {
   label: string;
   emphasis: boolean;
@@ -16,6 +17,10 @@ function TermsLink({ label, emphasis }: TermsLinkProps) {
       </a>
     </li>
   );
+=======
+function TermsLink() {
+  return null;
+>>>>>>> 43b1759641ba72fff8e86afc5492b443d571ebe2
 }
 
 export default TermsLink;

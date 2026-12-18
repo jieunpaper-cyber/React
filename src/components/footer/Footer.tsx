@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { guideLinks, snsLinks } from "../../data/footer";
 import FooterGuideLink from "./FooterGuideLink";
 import FooterLogoLink from "./FooterLogoLink";
@@ -22,5 +23,9 @@ function Footer() {
       />
     </div>
   );
+=======
+function Footer() {
+  return null;
+>>>>>>> 43b1759641ba72fff8e86afc5492b443d571ebe2
 }
 export default Footer;
