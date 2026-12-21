@@ -1,19 +1,22 @@
-<!doctype html>
+<!doctype html> <!-- 페이지의 시작 -->
 <html lang="en">
- <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+ <head> <!-- 페이지 설정과 정보를 적는 영역 -->
+  <meta charset="UTF-8" /> <!-- 한글이 깨지지 않도록 문자 인코딩을 UTF-8로 설정한다. -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> <!-- 브라우저 탭에 표시할 작은 아이콘 파일의 경로를 지정한다. -->
   <!-- Pretendard GOV CDN으로 불러오기 -->
   <link
    rel="stylesheet"
    crossorigin
    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-gov-dynamic-subset.min.css"
   />
+  <!-- 휴대전화 화면에서도 페이지 너비가 기기에 맞게 보이도록 설정한다. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- 브라우저 탭에 표시할 페이지 제목 -->
   <title>대한민국 구석구석 클론코딩</title>
  </head>
- <body>
-  <div id="root"></div>
+ <body> <!-- 브라우저 화면에 표시될 페이지 내용이 들어가는 영역 -->
+  <div id="root"></div> <!-- React가 화면을 그릴 자리 -->
+  <!-- 브라우저가 React 앱의 시작 파일인 main.tsx를 불러오게 한다. -->
   <script type="module" src="/src/main.tsx"></script>
  </body>
 </html>
