@@ -9,7 +9,7 @@ import HeroSlide from "./HeroSlide";
 import PauseButton from "../common/PauseButton";
 
 function Hero() {
-  const [swiper, setSwiepr] = useState<SwiperInstance | null>(null);
+  const [swiper, setSwiper] = useState<SwiperInstance | null>(null);
   const [isPlaying, setIsPlaying] = useState(true);
 
   // 버튼을 누르면: 재생중이면 멈추고, 멈춰 있으면 다시 재생
