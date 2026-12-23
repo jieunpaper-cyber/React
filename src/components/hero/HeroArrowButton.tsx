@@ -2,9 +2,9 @@ type HeroArrowButtonProps = {
   direction: "prev" | "next";
 };
 
-// 지름 56px 반투명 검정 원 - 원본 1920px 측정 (docs/reference/hero.md)
+// 지름 56px 반투명 검정 원 — 원본 1920px 측정 (docs/reference/hero.md)
 const buttonClass =
-  "absolute top-0.5 flex size-14 cursor-pointer items-center justify-center";
+  "absolute top-0.5 flex size-14 cursor-pointer items-center justify-center rounded-full bg-[rgb(0_0_0/40%)] text-on-primary shadow-[1px_1px_6px_rgb(26_26_26/12%)] backdrop-blur-[5px]";
 
 function HeroArrowButton({ direction }: HeroArrowButtonProps) {
   const isPrev = direction === "prev";
