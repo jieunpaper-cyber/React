@@ -1,5 +1,5 @@
 type ArrowButtonProps = {
-  direction: "prew" | "next";
+  direction: "prev" | "next";
   size: "sm" | "lg";
   label: string;
   className?: string;
